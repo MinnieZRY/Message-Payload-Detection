@@ -1,0 +1,5 @@
+{
+  "name": "医智监控",
+  "description": "医院 AI 平台性能监控面板，提供针对模型响应时间和 Token 使用情况的高级箱线图压力分析功能。",
+  "requestFramePermissions": []
+}
